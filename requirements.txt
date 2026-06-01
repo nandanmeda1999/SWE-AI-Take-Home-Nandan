@@ -1,0 +1,4 @@
+chromadb
+fastmcp
+PyMuPDF
+sentence-transformers
